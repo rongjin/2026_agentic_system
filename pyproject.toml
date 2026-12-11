@@ -1,0 +1,28 @@
+[project]
+name = "support-agent"
+version = "0.1.0"
+description = "Customer support agent for an online retailer: a study project for context engineering, harnesses, RAG and evals."
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.40",     # OpenAI-compatible client: works with Ollama, vLLM and hosted APIs
+    "pydantic>=2",
+    "numpy",            # vector math for the first, hand-built vector index
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+rag = ["rank-bm25"]     # lexical retrieval for hybrid search (milestone 3)
+
+[project.scripts]
+support-agent = "support_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

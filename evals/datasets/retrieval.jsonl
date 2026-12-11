@@ -1,0 +1,5 @@
+{"query": "How long do I have to return headphones?", "relevant_sources": ["returns_policy.md"], "relevant_sections": ["Return window"]}
+{"query": "Can I return a gift card?", "relevant_sources": ["returns_policy.md"], "relevant_sections": ["Non-returnable items"]}
+{"query": "My package says delivered but I never got it", "relevant_sources": ["shipping_policy.md"], "relevant_sections": ["Lost packages"]}
+{"query": "Do you ship to the UK?", "relevant_sources": ["shipping_policy.md"], "relevant_sections": ["International shipping"]}
+{"query": "The price dropped after I bought it", "relevant_sources": ["warranty_and_account.md"], "relevant_sections": ["Price adjustments"]}

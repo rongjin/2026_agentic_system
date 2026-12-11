@@ -1,0 +1,18 @@
+{
+  "customers": [
+    {"id": "C001", "name": "Alex Kim", "email": "alex@example.com", "tier": "gold"},
+    {"id": "C002", "name": "Sam Rivera", "email": "sam@example.com", "tier": "standard"}
+  ],
+  "products": [
+    {"sku": "SKU-HEAD-01", "name": "Wireless Headphones", "price": 129.0, "category": "electronics", "returnable": true},
+    {"sku": "SKU-MUG-02", "name": "Ceramic Mug", "price": 14.0, "category": "home", "returnable": true},
+    {"sku": "SKU-GIFT-03", "name": "Gift Card $50", "price": 50.0, "category": "gift_card", "returnable": false}
+  ],
+  "orders": [
+    {"id": "O1001", "customer_id": "C001", "items": [{"sku": "SKU-HEAD-01", "qty": 1}], "status": "delivered", "placed_at": "2026-11-20", "delivered_at": "2026-11-24", "total": 129.0},
+    {"id": "O1002", "customer_id": "C001", "items": [{"sku": "SKU-MUG-02", "qty": 2}], "status": "shipped", "placed_at": "2026-12-08", "delivered_at": null, "total": 28.0},
+    {"id": "O1003", "customer_id": "C002", "items": [{"sku": "SKU-GIFT-03", "qty": 1}], "status": "delivered", "placed_at": "2026-10-01", "delivered_at": "2026-10-01", "total": 50.0}
+  ],
+  "refunds": [],
+  "tickets": []
+}
